@@ -1,0 +1,4 @@
+Link to Labview Tutorials: EXTREMELY HELPFUL IF YOU ACTUALLY WANT TO ACHIEVE SOMETHING IN LIFE
+[Link](https://www.youtube.com/watch?v=zAiPckprQbg)
+
+Another tutorial: http://www.pobots.com/files/8213/5726/0394/mecanum.pdf
