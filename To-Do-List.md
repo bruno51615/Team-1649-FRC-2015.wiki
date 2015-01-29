@@ -9,11 +9,10 @@
 - Webcam (# 2)
 
 
-- Dashboard Adjustment (# 2) * Bruno  [spoiler] Possible to be done, depends on later test[/spoiler]
+- Dashboard Adjustment (# 2) * Bruno  ``Possible to be done, depends on later test``
 
   - Speed
   - Deadzone
-
 
 
 
