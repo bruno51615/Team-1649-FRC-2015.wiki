@@ -9,9 +9,11 @@ Tasks due Jan, 31
 - Webcam (# 2)
 
 
-- Dashboard Adjustment (# 2) * Bruno
+- Dashboard Adjustment (# 2) * Bruno  [spoiler] Possible to be done, depends on later test[/spoiler]
+
   - Speed
   - Deadzone
+
 
 
 
