@@ -14,5 +14,7 @@
   - Speed
   - Deadzone
 
-
+Accel
+Camera
+Auto
 
