@@ -1,4 +1,6 @@
-``Tasks due Jan, 31
+Accel
+Camera
+Auto
 
 - Elavator on POV (# 1) * Noah
                         
@@ -14,7 +16,4 @@
   - Speed
   - Deadzone
 
-Accel
-Camera
-Auto
 
