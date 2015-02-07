@@ -1,6 +1,13 @@
-Accel
+Acceleration (Exponential Acceleration)
+
 Camera
-Auto
+
+
+Autonomate Phase
+
+
+Digital I/O (elevator safety)
+
 
 - Elavator on POV (# 1) * Noah
                         
