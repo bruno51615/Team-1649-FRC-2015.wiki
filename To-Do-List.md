@@ -1,7 +1,5 @@
 Acceleration (Exponential Acceleration)
 
-Camera
-
 
 Autonomate Phase
 
